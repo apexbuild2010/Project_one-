@@ -37,7 +37,7 @@ Keep guessing until you solve the mystery!
 1. Clone this repository:
 
    ```bash
-   https://github.com/apexbuild2010/Project_one-.git
+   git clone https://github.com/apexbuild2010/Project_one-.git
    ```
 
 2. Navigate into the project folder:
