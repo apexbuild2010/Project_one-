@@ -35,22 +35,20 @@ Keep guessing until you solve the mystery!
 ## 🚀 How to Run
 
 1. Clone this repository:
-
-   ```bash
-   git clone https://github.com/apexbuild2010/Project_one-.git
-   ```
+```bash
+git clone [https://github.com/apexbuild2010/Project_one-.git](https://github.com/apexbuild2010/Project_one-.git)
+```
 
 2. Navigate into the project folder:
-
-   ```bash
-  cd Project_one-
-   ```
+```bash
+cd Project_one-
+```
 
 3. Run the game:
+```bash
+python3 main.py
+```
 
-   ```bash
-   python3 main.py
-   ```
 
 ## 📚 What I Learned
 
